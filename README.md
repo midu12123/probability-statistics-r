@@ -1,35 +1,35 @@
-# Probabilidade e Estatística em R
+# Probability and Statistics in R
 
-Projeto da unidade curricular **Probabilidade e Estatística** da Licenciatura em Engenharia Eletrónica (LEE) do Instituto Superior Técnico. Divide-se em duas partes: visualização de dados com **ggplot2** e simulação e inferência estatística.
+Project for the **Probability and Statistics** course of the BSc in Electronics Engineering at Instituto Superior Técnico (IST). It has two parts: data visualisation with **ggplot2**, and simulation and statistical inference.
 
-## Visualização de dados (ggplot2)
+## Data visualisation (ggplot2)
 
-### Densidade vs. qualidade do vinho
-Boxplots paralelos da raiz quadrada da densidade para cada nível de qualidade, num conjunto de cerca de 4900 vinhos verdes brancos. Os pontos estão dispersos (*jitter*) para reduzir a sobreposição.
+### Density vs. wine quality
+Parallel box plots of the square root of density for each quality level, in a dataset of about 4,900 white Vinho Verde wines. Points are jittered to reduce overlap.
 [`q1_densidade_vs_qualidade.R`](visualizacao/q1_densidade_vs_qualidade.R)
 
-<img src="imagens/q1-densidade-qualidade.png" width="560" alt="Boxplots da densidade por qualidade">
+<img src="imagens/q1-densidade-qualidade.png" width="560" alt="Box plots of density by quality">
 
-### Produção de vinho na UE em 2001
-Produção por categoria de vinho em França, Itália, Espanha, Portugal e nos restantes países, com dados da Comissão Europeia. Inclui limpeza e agregação dos dados.
+### Wine production in the EU in 2001
+Production by wine category in France, Italy, Spain, Portugal and the remaining countries, using European Commission data. Includes data cleaning and aggregation.
 [`q2_producao_vinho_ue_2001.R`](visualizacao/q2_producao_vinho_ue_2001.R)
 
-<img src="imagens/q2-producao-vinho-ue.png" width="560" alt="Produção de vinho por país e categoria">
+<img src="imagens/q2-producao-vinho-ue.png" width="560" alt="Wine production by country and category">
 
-### Temperatura horária em junho de 2012
-Série temporal da temperatura hora a hora, com a mediana diária sobreposta.
+### Hourly temperature in June 2012
+Time series of the hourly temperature, with the daily median overlaid.
 [`q3_temperatura_junho_2012.R`](visualizacao/q3_temperatura_junho_2012.R)
 
-<img src="imagens/q3-temperatura-junho-2012.png" width="560" alt="Temperatura horária em junho de 2012">
+<img src="imagens/q3-temperatura-junho-2012.png" width="560" alt="Hourly temperature in June 2012">
 
-## Simulação e inferência
+## Simulation and inference
 
-| Script | Tema |
+| Script | Topic |
 |---|---|
-| [`q4_weibull_monte_carlo.R`](simulacao-inferencia/q4_weibull_monte_carlo.R) | Valor esperado de uma distribuição de Weibull (tempo de vida de uma componente aeronáutica) calculado de duas formas: com a função gama e por integração de Monte Carlo |
-| [`q5_dados_grao_duque.R`](simulacao-inferencia/q5_dados_grao_duque.R) | O problema do Grão-Duque da Toscana: porque é que a soma 10 com três dados sai mais vezes do que a soma 9, verificado por simulação |
-| [`q7_maxima_verosimilhanca_gama.R`](simulacao-inferencia/q7_maxima_verosimilhanca_gama.R) | Estimação de máxima verosimilhança dos parâmetros de uma distribuição gama, com resolução numérica (`uniroot` e função digama) |
+| [`q4_weibull_monte_carlo.R`](simulacao-inferencia/q4_weibull_monte_carlo.R) | Expected value of a Weibull distribution (lifetime of an aircraft component) computed in two ways: with the gamma function and by Monte Carlo integration |
+| [`q5_dados_grao_duque.R`](simulacao-inferencia/q5_dados_grao_duque.R) | The Grand Duke of Tuscany's problem: why a sum of 10 with three dice comes up more often than a sum of 9, checked by simulation |
+| [`q7_maxima_verosimilhanca_gama.R`](simulacao-inferencia/q7_maxima_verosimilhanca_gama.R) | Maximum likelihood estimation of the parameters of a gamma distribution, solved numerically (`uniroot` and the digamma function) |
 
-## Como correr
+## How to run
 
-Os scripts precisam do R com os pacotes `ggplot2` e `readxl`. Os scripts Q1 e Q3 descarregam os dados diretamente da internet. O Q2 precisa do ficheiro `wine_prod_EU.xlsx` na mesma pasta.
+The scripts need R with the `ggplot2` and `readxl` packages. Q1 and Q3 download their data directly from the internet. Q2 needs the file `wine_prod_EU.xlsx` in the same folder.
