@@ -6,29 +6,29 @@ Project for the **Probability and Statistics** course of the BSc in Electronics 
 
 ### Density vs. wine quality
 Parallel box plots of the square root of density for each quality level, in a dataset of about 4,900 white Vinho Verde wines. Points are jittered to reduce overlap.
-[`q1_densidade_vs_qualidade.R`](visualizacao/q1_densidade_vs_qualidade.R)
+[`q1_density_vs_quality.R`](visualization/q1_density_vs_quality.R)
 
-<img src="imagens/q1-densidade-qualidade.png" width="560" alt="Box plots of density by quality">
+<img src="images/q1-density-quality.png" width="560" alt="Box plots of density by quality">
 
 ### Wine production in the EU in 2001
 Production by wine category in France, Italy, Spain, Portugal and the remaining countries, using European Commission data. Includes data cleaning and aggregation.
-[`q2_producao_vinho_ue_2001.R`](visualizacao/q2_producao_vinho_ue_2001.R)
+[`q2_eu_wine_production_2001.R`](visualization/q2_eu_wine_production_2001.R)
 
-<img src="imagens/q2-producao-vinho-ue.png" width="560" alt="Wine production by country and category">
+<img src="images/q2-eu-wine-production.png" width="560" alt="Wine production by country and category">
 
 ### Hourly temperature in June 2012
 Time series of the hourly temperature, with the daily median overlaid.
-[`q3_temperatura_junho_2012.R`](visualizacao/q3_temperatura_junho_2012.R)
+[`q3_temperature_june_2012.R`](visualization/q3_temperature_june_2012.R)
 
-<img src="imagens/q3-temperatura-junho-2012.png" width="560" alt="Hourly temperature in June 2012">
+<img src="images/q3-temperature-june-2012.png" width="560" alt="Hourly temperature in June 2012">
 
 ## Simulation and inference
 
 | Script | Topic |
 |---|---|
-| [`q4_weibull_monte_carlo.R`](simulacao-inferencia/q4_weibull_monte_carlo.R) | Expected value of a Weibull distribution (lifetime of an aircraft component) computed in two ways: with the gamma function and by Monte Carlo integration |
-| [`q5_dados_grao_duque.R`](simulacao-inferencia/q5_dados_grao_duque.R) | The Grand Duke of Tuscany's problem: why a sum of 10 with three dice comes up more often than a sum of 9, checked by simulation |
-| [`q7_maxima_verosimilhanca_gama.R`](simulacao-inferencia/q7_maxima_verosimilhanca_gama.R) | Maximum likelihood estimation of the parameters of a gamma distribution, solved numerically (`uniroot` and the digamma function) |
+| [`q4_weibull_monte_carlo.R`](simulation-inference/q4_weibull_monte_carlo.R) | Expected value of a Weibull distribution (lifetime of an aircraft component) computed in two ways: with the gamma function and by Monte Carlo integration |
+| [`q5_grand_duke_dice.R`](simulation-inference/q5_grand_duke_dice.R) | The Grand Duke of Tuscany's problem: why a sum of 10 with three dice comes up more often than a sum of 9, checked by simulation |
+| [`q7_gamma_maximum_likelihood.R`](simulation-inference/q7_gamma_maximum_likelihood.R) | Maximum likelihood estimation of the parameters of a gamma distribution, solved numerically (`uniroot` and the digamma function) |
 
 ## How to run
 
